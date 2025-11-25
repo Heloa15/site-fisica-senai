@@ -1,0 +1,38 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background: #f4f6f9;
+    color: #333;
+}
+header {
+    background: linear-gradient(135deg, #3b82f6, #0ea5e9);
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+.content-box {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.experiment-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px auto;
+    width: 90%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+#signalOutput {
+    font-size: 22px;
+    margin-top: 10px;
+    font-weight: bold;
+}
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #e2e8f0;
+    margin-top: 40px;
+}
